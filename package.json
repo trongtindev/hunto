@@ -1,0 +1,25 @@
+{
+  "name": "hunto",
+  "version": "0.0.1",
+  "description": "Hunter Crypto",
+  "author": {
+    "name": "trongtin.dev"
+  },
+  "license": "MIT",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "format": "turbo run format",
+    "typecheck": "turbo run typecheck",
+    "prepare": "turbo run prepare"
+  },
+  "devDependencies": {
+    "eslint": "^10.0.2",
+    "prettier": "^3.7.4",
+    "turbo": "^2.8.13",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.56.1"
+  },
+  "packageManager": "pnpm@10.26.0"
+}
